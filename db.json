@@ -1,0 +1,25 @@
+{
+"pytania":[
+  {
+    "tresc":"Stolicą Polski było",
+    "odpa":"Sosnowiec",
+    "odpb":"Wilkowyje",
+    "odpc":"Gniezno",
+    "poprawna":2
+  },
+  {
+     "tresc":"Prezydentem Polski był",
+    "odpa":"Jarosław Kaczynski",
+    "odpb":"Lech Wałęsa",
+    "odpc":"Paweł Kozioł",
+    "poprawna":1
+  },
+  {
+     "tresc":"W maju na praktyki idzie klasa",
+    "odpa":"2",
+    "odpb":"3",
+    "odpc":"4",
+    "poprawna":2
+  }
+]
+}
